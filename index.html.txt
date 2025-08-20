@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Run Like Us - Promo Speciale</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0a0a0a;
+      color: #fff;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      background: #111;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 255, 128, 0.3);
+    }
+    img.logo {
+      max-width: 200px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      color: #3BFF64;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    .cta {
+      display: inline-block;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(90deg, #3BFF64, #00C2FF);
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px rgba(0, 255, 128, 0.6);
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+    footer a {
+      color: #3BFF64;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="assets/logo.png" alt="Run Like Us" class="logo">
+    <h1>Benvenuto, runner!</h1>
+    <p>Congratulazioni, hai trovato la nostra promozione speciale!</p>
+    <p>Sei pronto a superare i tuoi limiti, a sentirti parte di una community che non si ferma mai, con la pioggia o con il sole?</p>
+    <p><strong>Iscriviti ora con l'abbonamento trimestrale</strong> e ricevi in omaggio l'esclusiva giacca antipioggia Nike personalizzata "Run Like Us".</p>
+    <p>Non perdere tempo, la promozione è limitata. Iscriviti subito e diventa uno di noi!</p>
+    <a class="cta" href="https://wa.me/393245482660?text=Ciao!%20Ho%20trovato%20il%20QR%20Run%20Like%20Us%20e%20voglio%20attivare%20la%20promo!">Iscriviti su WhatsApp</a>
+    <footer>
+      <p>Promo valida fino ad esaurimento scorte</p>
+      <p><a href="https://runlikeus.it" target="_blank">Torna al sito ufficiale</a></p>
+    </footer>
+  </div>
+</body>
+</html>
